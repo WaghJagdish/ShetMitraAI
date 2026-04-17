@@ -1,0 +1,26 @@
+# ShetMitra AI — Backend Dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Web Framework ─────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9      # For file uploads
+
+# ── LLM ──────────────────────────────────────────────────
+google-generativeai>=0.7.0   # Gemini API
+
+# ── Speech-to-Text ────────────────────────────────────────
+openai-whisper>=20231117     # Whisper tiny model
+
+# ── Text-to-Speech ───────────────────────────────────────
+gTTS>=2.5.1                  # Google TTS (free, no GPU)
+
+# ── Data & Utilities ─────────────────────────────────────
+numpy>=1.24.0                # Whisper dependency
+python-dotenv>=1.0.0         # .env file loading
+pydantic>=2.0.0              # FastAPI data validation
+
+# ── Optional (uncomment if needed) ───────────────────────
+# soundfile>=0.12.1          # Audio file reading
+# torch>=2.0.0               # Required by Whisper (auto-installed)
+# torchaudio>=2.0.0          # Audio processing
